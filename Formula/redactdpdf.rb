@@ -44,7 +44,7 @@ class GitHubPrivateRepositoryDownloadStrategy < CurlDownloadStrategy
 end
 
 class Redactdpdf < Formula
-  desc     "PDF metadata scrubber, linearizer and timestamp setter"
+  desc     "Sanitises corporate and personal PDF metadata, with the original kept for audit"
   homepage "https://github.com/NotADeckChair/redactdPDF"
   url      "https://api.github.com/repos/NotADeckChair/redactdPDF/tarball/v0.4.2-aee498c",
            using: GitHubPrivateRepositoryDownloadStrategy
